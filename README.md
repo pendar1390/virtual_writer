@@ -1,4 +1,4 @@
-# 🖐️ Air Writer AI
+# 🖐️ virtual Writer 
 
 An AI-powered virtual whiteboard that allows you to draw, erase, highlight, and navigate PDF pages using only your hand gestures via a standard webcam.
 
